@@ -15,5 +15,5 @@ claude plugin marketplace add denson/denson-marketplace
 Then install individual plugins:
 
 ```bash
-claude plugin install denson-marketplace@ariadne-core
+claude plugin install ariadne-core@denson-marketplace
 ```
