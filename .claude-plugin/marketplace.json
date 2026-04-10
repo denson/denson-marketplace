@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "denson-marketplace",
+  "description": "Denson Smith's plugin marketplace for Claude Code.",
+  "owner": {
+    "name": "Denson Smith",
+    "email": "densonsmith2@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "ariadne-core",
+      "description": "Document extraction and retrieval pipeline that converts 20+ formats to clean Markdown, saving frontier-LLM token costs.",
+      "category": "productivity",
+      "source": {
+        "source": "github",
+        "repo": "denson/ariadne-core"
+      }
+    }
+  ]
+}
